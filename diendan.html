@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TNGEMZONE</title>
+<link rel="stylesheet" href="./thukt.css"></head>
+<style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .danh-sach-huong-dan {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px; 
+        }
+        .bang-game-rieng {
+            background-color: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            scroll-margin-top: 30px; 
+        }
+        .bang-game-rieng .tieu-de-game {
+            color: #0284c7;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 0;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #38bdf8;
+        }
+        .bang-chi-tiet {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        .bang-chi-tiet th, 
+        .bang-chi-tiet td {
+            border: 1px solid #e2e8f0;
+            padding: 10px 14px;
+            text-align: left;
+            font-size: 14px;
+            vertical-align: top;
+        }
+
+        .bang-chi-tiet th {
+            background-color: #f1f5f9;
+            color: #0f172a;
+            width: 28%;
+            font-weight: bold;
+        }
+
+        .bang-chi-tiet td {
+            color: #334155;
+            line-height: 1.5;
+        }
+
+        .bang-chi-tiet ul {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        .bang-chi-tiet li {
+            margin-bottom: 4px;
+        }
+    </style>
+<body>
+<header>
+    <div class="tieude">
+        TN<span>GEMZONE</span><p id="slg">Nâng tầm trải nghiệm_Kết nối đam mê</p>
+    </div>
+    </div>
+</header>
+<main>
+<nav class="ide">
+        <a href="./index.html">Sảnh game</a>
+        <a href="./diendan.html"class="active">Diễn đàn</a>
+        <a href="./giaitri.html">Giải trí</a>
+        <a href="./lienhe.html">Liên hệ</a>
+        <a href="./conggame.html">Cổng game</a>
+</nav>
+<div class="bang">
+        <div class="n">
+            <h3>3D Hologram</h3>
+            <p>- Tìm hiểu game 1 là gì, phím tắt cơ bản của trò chơi?</p>
+            <a href="#hdgame1">
+                <img src="./img/game1.jpg" alt="ag1">
+            </a>
+        </div>
+        <div class="n">
+            <h3>Time Blender</h3>
+            <p>- Tìm hiểu game Time Blender là gì, phím tắt cơ bản?</p>
+            <a href="#hdgame2">
+                <img src="./img/game2.jpg" alt="ag2">
+            </a>
+        </div>
+        <div class="n">
+            <h3>Flappy Bat Demon</h3>
+            <p>- Tìm hiểu game Flappy Bat Demon là gì, phím tắt cơ bản?</p>
+            <a href="#hdgame3">
+                <img src="./img/game3.jpg" alt="ag3">
+            </a>
+        </div>
+        <div class="n">
+            <h3>Game 4</h3>
+            <p>- Tìm hiểu game 4 là gì, phím tắt cơ bản của trò chơi?</p>
+            <a href="#hdgame4">
+                <img src="./img/game4.jpg" alt="ag4">
+            </a>
+        </div>
+    </div>
+    <div class="danh-sach-huong-dan">
+    <div id="hdgame1" class="bang-game-rieng">
+        <h3 class="tieu-de-game">Game 1: 3D Hologram</h3>
+        <table class="bang-chi-tiet">
+            <tr>
+                <th>Mô tả trò chơi</th>
+                <td>Trò chơi tương tác 3D sử dụng webcam và cử chỉ bàn tay để điều khiển mô hình hologram trên màn hình. Mới vào hệ thống tạo một khối hologram gồm khoảng 8.000 hạt sáng màu cyan xếp hình cầu xoay nhẹ.</td>
+            </tr>
+            <tr>
+                <th>Công nghệ & Điều khiển</th>
+                <td>Sử dụng <b>MediaPipe Hands</b> để nhận diện tối đa 2 bàn tay qua webcam. Hiển thị thông báo “Hệ thống trực tuyến. Quét bàn tay...” và khung nhỏ quan sát ở góc phải.</td>
+            </tr>
+            <tr>
+                <th>Giao diện màn hình</th>
+                <td>
+                    <ul>
+                        <li>Mô hình hologram 3D toàn màn hình.</li>
+                        <li>Khung camera góc trên bên phải.</li>
+                        <li>Bảng hướng dẫn góc dưới bên trái.</li>
+                        <li>Dòng trạng thái hoạt động camera/AI.</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <div id="hdgame2" class="bang-game-rieng">
+        <h3 class="tieu-de-game">Game 2: Time Blender - Hành Trình Rừng Thiêng</h3>
+        <table class="bang-chi-tiet">
+            <tr>
+                <th>Mô tả trò chơi</th>
+                <td>Trò chơi nhập vai vượt chướng ngại vật 2D pixel cổ điển. Người chơi điều khiển nhân vật khám phá khu rừng, vượt chướng ngại vật, tránh quái vật, nhặt vàng và tìm chìa khóa sang màn. (Khung chơi 900 × 500px).</td>
+            </tr>
+            <tr>
+                <th>Vật phẩm thu thập</th>
+                <td>
+                    <ul>
+                        <li><b>Tiền vàng:</b> +10 điểm (có hiệu ứng hạt & âm thanh).</li>
+                        <li><b>Chìa khóa:</b> +50 điểm & mở cổng sang màn.</li>
+                        <li><b>Rương kho báu:</b> +100 điểm & hiệu ứng mở rương.</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Quái vật & Bẫy</th>
+                <td>
+                    <ul>
+                        <li><b>Quái vật:</b> Frog (Ếch), Boar (Lợn rừng), Golem (Quái đá lớn).</li>
+                        <li><b>Bẫy:</b> Gai nhọn trên đường hoặc rơi khỏi màn chơi.</li>
+                        <li><b>Mạng chơi:</b> 5 Mạng (chạm quái/bẫy mất 1 mạng, hết mạng hiện GAME OVER).</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <div id="hdgame3" class="bang-game-rieng">
+        <h3 class="tieu-de-game">Game 3: Flappy Bat Demon – Quỷ Giới</h3>
+        <table class="bang-chi-tiet">
+            <tr>
+                <th>Mô tả trò chơi</th>
+                <td>Game bay vượt chướng ngại vật pixel. Người chơi điều khiển con dơi bay qua các khoảng trống giữa các chướng ngại vật để đạt điểm cao nhất. Bắt đầu với 3 mạng, độ khó tăng dần theo điểm số.</td>
+            </tr>
+            <tr>
+                <th>Các Cấp độ (Màn)</th>
+                <td>
+                    <ul>
+                        <li><b>Màn 1 - QUỶ GIỚI:</b> Khu vực bắt đầu, tốc độ chậm, khoảng cách rộng.</li>
+                        <li><b>Màn 2 - HỎA NGỤC:</b> Từ 10 điểm, tốc độ tăng, khoảng cách hẹp lại.</li>
+                        <li><b>Màn 3 - HƯ KHÔNG:</b> Từ 20 điểm trở lên, khu vực khó nhất.</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Boss & Thua game</th>
+                <td>
+                    <ul>
+                        <li><b>Trận chiến Boss:</b> Kích hoạt khi đạt 15 hoặc 30 điểm (có thanh máu Boss riêng).</li>
+                        <li><b>Hồi sinh:</b> Hết mạng hiện "DIỆT VONG", bấm nút CHƠI LẠI hoặc phím <code>SPACE</code> để chơi lại.</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <div id="hdgame4" class="bang-game-rieng">
+        <h3 class="tieu-de-game">Game 4: AR Air Drawing</h3>
+        <table class="bang-chi-tiet">
+            <tr>
+                <th>Mô tả trò chơi</th>
+                <td>Trò chơi vẽ tương tác bằng cử chỉ bàn tay qua webcam. Hệ thống MediaPipe Hands nhận diện cử chỉ ngón tay trong không gian thực để vẽ, tẩy và di chuyển bản vẽ trên canvas (được lật gương).</td>
+            </tr>
+            <tr>
+                <th>Cơ chế Điều khiển</th>
+                <td>Sử dụng các thao tác bàn tay: <strong>Chụm ngón, chỉ ngón trỏ, xòe bàn tay, nắm tay</strong> để điều khiển bút, tẩy và di chuyển bản vẽ mà không cần chuột hay bàn phím.</td>
+            </tr>
+            <tr>
+                <th>Các trạng thái nhận diện</th>
+                <td>
+                    <ul>
+                        <li><b>Đang Vẽ / Đang Tẩy / Đang Di Chuyển</b></li>
+                        <li><b>Bút đang BẬT / Bút đang TẮT</b></li>
+                        <li><b>Không thấy bàn tay</b> (khi camera mất tín hiệu)</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+</div>
+</section>
+</main>
+<footer>
+    <div class="thong-tin-chan-trang">
+      <p><b>Thông tin liên hệ:</b> Nguyễn Thị Thu Ngân</p>
+      <p><b>SĐT:</b> 0355518725</p>
+      <p><b>Địa chỉ:</b> Tân Thạnh, Thanh Bình, Tỉnh Đồng Tháp</p>
+    </div>
+    <p class="ban-quyen">
+      Phát triển bởi <a href="#">Công ty TNHH Một Thành Viên</a>
+    </p>
+  </footer>
+</body>
+</html>
