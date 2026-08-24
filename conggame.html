@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TNGEMZONE</title>
+  <link rel="stylesheet" href="./thukt.css">
+</head>
+<body>
+  <header>
+     <div class="tieude">
+      TN<span>GEMZONE</span><br>
+    <p id="slg">Nâng tầm trải nghiệm_Kết nối đam mê</p>
+    </div>
+  </header>
+<nav class="thanh-dieu-huong">
+      <a href="./index.html" >Sảnh game</a>
+      <a href="./diendan.html" >Diễn đàn</a>
+      <a href="./giaitri.html">Giải trí</a>
+      <a href="./lienhe.html">Liên hệ</a>
+      <a href="./conggame.html" class="active">Cổng game</a>
+    </nav>
+<main>
+    <div class="tieu-de-trang">
+        <h2 style="font-family: 'Times New Roman', Times, serif;">CỔNG GAME TNGEMZONE</h2>
+        <p>Chọn trò chơi yêu thích của bạn và bắt đầu trải nghiệm ngay!</p>
+    </div>
+    <div class="khung-danh-sach-game">
+        <div class="the-tro-choi">
+            <img src="./img/game1.jpg" alt="3D Hologram">
+            <div class="noidung-tro-choi">
+                <h3>3D Hologram</h3>
+                <p>Trò chơi tương tác 3D sử dụng webcam và cử chỉ bàn tay.</p>
+                <button class="nut-mo-hop-thoai" onclick="moHopThoaiVaoGame('Game 1: 3D Hologram', './game1.html')">VÀO GAME</button>
+            </div>
+        </div>
+        <div class="the-tro-choi">
+            <img src="./img/game2.jpg" alt="Time Blender">
+            <div class="noidung-tro-choi">
+                <h3>Time Blender</h3>
+                <p>Trò chơi nhập vai vượt chướng ngại vật 2D pixel cổ điển.</p>
+                <button class="nut-mo-hop-thoai" onclick="moHopThoaiVaoGame('Game 2: Time Blender', './game2.html')">VÀO GAME</button>
+            </div>
+        </div>
+        <div class="the-tro-choi">
+            <img src="./img/game3.jpg" alt="Flappy Bat Demon">
+            <div class="noidung-tro-choi">
+                <h3>Flappy Bat Demon</h3>
+                <p>Game bay vượt chướng ngại vật quỷ giới cực kỳ hấp dẫn.</p>
+                <button class="nut-mo-hop-thoai" onclick="moHopThoaiVaoGame('Game 3: Flappy Bat Demon', './game3.html')">VÀO GAME</button>
+            </div>
+        </div>
+        <div class="the-tro-choi">
+            <img src="./img/game4.jpg" alt="AR Air Drawing">
+            <div class="noidung-tro-choi">
+                <h3>AR Air Drawing</h3>
+                <p>Trò chơi vẽ tương tác bằng cử chỉ bàn tay qua webcam.</p>
+                <button class="nut-mo-hop-thoai" onclick="moHopThoaiVaoGame('Game 4: AR Air Drawing', './game4.html')">VÀO GAME</button>
+            </div>
+        </div>
+    </div>
+    <div id="hop-thoai-xac-nhan" class="hop-thoai-nen">
+        <div class="hop-thoai-noi-dung">
+            <span class="nut-dong-hop-thoai" onclick="dongHopThoaiVaoGame()">&times;</span>
+            <h3 id="ten-game-duoc-chon">Tên Game</h3>
+            <p>Bạn đã sẵn sàng bước vào thế giới của trò chơi này chưa?</p>
+            <div class="nhom-nut-xac-nhan">
+                <a id="duong-dan-vao-game" href="#" class="nut-bat-dau-choi">CHƠI NGAY</a>
+                <button class="nut-huy-bo" onclick="dongHopThoaiVaoGame()">Hủy</button>
+            </div>
+        </div>
+    </div>
+</main>
+ <footer>
+    <div class="thong-tin-chan-trang">
+      <p><b>Thông tin liên hệ:</b> Nguyễn Thị Thu Ngân</p>
+      <p><b>SĐT:</b> 0355518725</p>
+      <p><b>Địa chỉ:</b> Tân Thạnh, Thanh Bình, Tỉnh Đồng Tháp</p>
+    </div>
+    <p class="ban-quyen">
+      Phát triển bởi <a href="#">Công ty TNHH Một Thành Viên</a>
+    </p>
+  </footer>
+  </body>
+  </html>
