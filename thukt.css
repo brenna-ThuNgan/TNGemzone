@@ -35,7 +35,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 9999;
-    background-image: url(./img/sanhgame.jpg);
+    background-image: url('./img/sanhgame.jpg');
 }
 
 header .tieude {
@@ -415,7 +415,7 @@ footer {
     padding: 20px 30px;
     flex-wrap: wrap;
     gap: 15px;
-    background-image: url(./img/ft.jpg);
+    background-image: url('./img/ft.jpg');
 }
 
 footer .thong-tin-chan-trang p {
