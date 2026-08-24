@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TNGEMZONE</title>
+    <link rel="stylesheet" href="./thukt.css">
+<style>
+    body { 
+  background: #f4f5f7; 
+  font-family: sans-serif; 
+}
+.khung-lien-he-diendan {
+  max-width: 400px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.tieu-de-lien-he { 
+  text-align: center; 
+  margin-bottom: 15px; 
+}
+.nhom-o-nhap { 
+  margin-bottom: 10px; 
+}
+
+.nhom-o-nhap label { 
+  display: block; 
+  font-size: 13px; 
+  font-weight: bold; 
+  margin-bottom: 4px; 
+}
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+.nut-gui-lien-he {
+  width: 100%;
+  padding: 10px;
+  background: #0072ff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.thong-tin-lien-he-truc-tiep { 
+  text-align: center; 
+  font-size: 13px; 
+  margin-top: 15px; 
+}
+.the-mang-xa-hoi a { 
+  margin: 0 5px; 
+  color: #0072ff; 
+  text-decoration: none; 
+  font-weight: bold; 
+}
+</style>
+</head>
+<body>
+  <header>
+    <div class="tieude">
+      TN<span>GEMZONE</span>
+      <p id="slg">Nâng tầm trải nghiệm_Kết nối đam mê</p>
+    </div>
+  </header>
+<nav class="ide">
+      <a href="./index.html">Sảnh game</a>
+      <a href="./diendan.html">Diễn đàn</a>
+      <a href="./giaitri.html">Giải trí</a>
+      <a href="./lienhe.html" class="active">Liên hệ</a>
+      <a href="./conggame.html">Cổng game</a>
+    </nav>
+  <main>
+    <div class="khung-lien-he-diendan">
+      <div class="tieu-de-lien-he">
+        <h2>HỖ TRỢ & LIÊN HỆ BAN QUẢN TRỊ</h2>
+        <p>Gửi yêu cầu hỗ trợ về tài khoản, tố cáo vi phạm hoặc hợp tác quảng cáo.</p>
+      </div>
+
+      <form class="bieu-mau-lien-he">
+        <div class="nhom-o-nhap">
+          <label for="username">Tên tài khoản (Ingame / Forum Name)</label>
+          <input type="text" id="username" name="username" placeholder="Nhập Username của bạn..." required>
+        </div>
+
+        <div class="nhom-o-nhap">
+          <label for="email">Email liên hệ</label>
+          <input type="email" id="email" name="email" placeholder="Email nhận phản hồi..." required>
+        </div>
+
+        <div class="nhom-o-nhap">
+          <label for="topic">Vấn đề cần hỗ trợ</label>
+          <select id="topic" name="topic" required>
+            <option value="" disabled selected>-- Chọn chủ đề --</option>
+            <option value="account">Vấn đề tài khoản (Mất pass, Khóa nick)</option>
+            <option value="report">Báo cáo vi phạm / Spam / Hack</option>
+            <option value="bug">Báo lỗi diễn đàn / Game Bug</option>
+            <option value="ads">Hợp tác & Quảng cáo</option>
+            <option value="other">Góp ý / Khác</option>
+          </select>
+        </div>
+
+        <div class="nhom-o-nhap">
+          <label for="message">Nội dung chi tiết</label>
+          <textarea id="message" name="message" rows="5" placeholder="Mô tả chi tiết vấn đề (đính kèm link bài viết nếu có)..." required></textarea>
+        </div>
+
+        <button type="submit" class="nut-gui-lien-he" onclick="alert('Đã gửi yêu cầu thành công')">GỬI YÊU CẦU</button>
+      </form>
+
+      <div class="thong-tin-lien-he-truc-tiep">
+        <p>HOẶC LIÊN HỆ TRỰC TIẾP QUA:</p>
+        <div class="the-mang-xa-hoi">
+          <a href="#" class="the-lien-ket discord">Discord Support</a>
+          <a href="#" class="the-lien-ket fanpage">Fanpage Admin</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="thong-tin-chan-trang">
+      <p><b>Thông tin liên hệ:</b> Nguyễn Thị Thu Ngân</p>
+      <p><b>SĐT:</b> 0355518725</p>
+      <p><b>Địa chỉ:</b> Tân Thạnh, Thanh Bình, Tỉnh Đồng Tháp</p>
+    </div>
+    <p class="ban-quyen">
+      Phát triển bởi <a href="#">Công ty TNHH Một Thành Viên</a>
+    </p>
+  </footer>
+</body>
+</html>
